@@ -1,0 +1,31 @@
+Book_ID,Title,Author,Genre,Pages,Year_Published
+1,Harry Potter and the Philosopher's Stone,J K Rowling,Fantasy,223,1997
+2,Harry Potter and the Chamber of Secrets,J K Rowling,Fantasy,251,1998
+3,Harry Potter and the Prisoner of Azkaban,J K Rowling,Fantasy,317,1999
+4,Matilda,Roald Dahl,Fiction,240,1988
+5,Charlie and the Chocolate Factory,Roald Dahl,Adventure,176,1964
+6,The BFG,Roald Dahl,Fantasy,224,1982
+7,The Jungle Book,Rudyard Kipling,Adventure,277,1894
+8,Kim,Rudyard Kipling,Fiction,320,1901
+9,Wings of Fire,A P J Abdul Kalam,Biography,180,1999
+10,Ignited Minds,A P J Abdul Kalam,Biography,205,2002
+11,The Blue Umbrella,Ruskin Bond,Fiction,90,1980
+12,The Room on the Roof,Ruskin Bond,Fiction,160,1956
+13,Diary of a Wimpy Kid,Jeff Kinney,Comedy,224,2007
+14,Diary of a Wimpy Kid: Rodrick Rules,Jeff Kinney,Comedy,240,2008
+15,The Alchemist,Paulo Coelho,Fiction,208,1988
+16,Eleven Minutes,Paulo Coelho,Fiction,320,2003
+17,Panchatantra Stories,Various,Mythology,150,200
+18,Ramayana,Valmiki,Mythology,500,500
+19,Malgudi Days,R K Narayan,Fiction,250,1982
+20,Swami and Friends,R K Narayan,Fiction,190,1935
+21,Geronimo Stilton:The Lost Treasure,Geronimo Stilton,Adventure,128,2004
+22,Geronimo Stilton:The Kingdom of Fantasy,Geronimo Stilton,Fantasy,320,2003
+23,The Famous Five: Five on a Treasure Island,Enid Blyton,Adventure,192,1942
+24,Secret Seven,Enid Blyton,Adventure,160,1949
+25,The Adventures of Tintin,Hergé,Adventure,256,1929
+26,Asterix the Gaul,Rene Goscinny,Comedy,112,1959
+27,The Lion King Storybook,Disney,Fiction,96,1994
+28,Jataka Tales,Various,Mythology,180,300
+29,The Canterville Ghost,Oscar Wilde,Fiction,112,1887
+30,Alice in Wonderland,Lewis Carroll,Fantasy,200,1865
